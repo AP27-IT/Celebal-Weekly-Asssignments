@@ -12,3 +12,10 @@
 7. Evaluate with loss curves
 8. Visualize original vs noisy vs denoised outputs
 9. Save the trained model
+
+
+
+If GitHub preview fails, open the notebook in:
+- Google Colab (https://colab.research.google.com/drive/144xBhAHpaeKWGs5guUJKDuZ11OcTpG6m?usp=sharing)
+- Jupyter Notebook
+- VS Code
