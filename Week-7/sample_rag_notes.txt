@@ -1,0 +1,32 @@
+Retrieval-Augmented Generation (RAG) is an AI framework that combines information
+retrieval with text generation. Instead of relying purely on the parametric knowledge
+stored inside a language model's weights, RAG systems fetch relevant external
+information at query time and use it to ground the model's response.
+
+The RAG pipeline generally has two major phases: retrieval and generation.
+In the retrieval phase, a user query is converted into a vector embedding and
+compared against a database of pre-computed document embeddings using similarity
+search (commonly cosine similarity or L2 distance). The top matching chunks of text
+are returned as context.
+
+In the generation phase, the retrieved context is combined with the original user
+question and passed to a language model as a prompt. The model then generates an
+answer that is grounded in the retrieved information rather than relying solely on
+what it memorized during training.
+
+Vector databases such as FAISS, Chroma, Pinecone, and Weaviate are commonly used to
+store and search embeddings efficiently. Popular embedding models include those from
+the Sentence-Transformers library, such as all-MiniLM-L6-v2, which map text into a
+dense numerical vector space where semantically similar sentences are close together.
+
+RAG systems are widely used for building chatbots over private company documents,
+customer support assistants, legal and medical document search tools, and academic
+research assistants. The key benefit of RAG is that it reduces hallucination and
+allows the knowledge base to be updated by simply adding new documents to the vector
+store, without retraining the underlying language model.
+
+Text chunking strategy plays an important role in retrieval quality. If chunks are
+too large, irrelevant information gets mixed in with relevant information. If chunks
+are too small, important context may be split across multiple chunks and lost.
+A common strategy is to use a fixed chunk size with a small overlap between
+consecutive chunks so that context is not abruptly cut off at chunk boundaries.
