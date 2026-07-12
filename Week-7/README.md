@@ -17,3 +17,9 @@ By combining document retrieval with language generation, the system:
 * Provides more reliable and explainable responses for users.
 
 This approach is particularly useful for applications such as knowledge management, document search, customer support, research assistance, and enterprise AI solutions.
+
+
+If GitHub preview fails, open the notebook in:
+- Google Colab (https://colab.research.google.com/drive/1eumkqWrd8ZzvNKd1tO58g2k8X_ZIHCMx?usp=sharing)
+- Jupyter Notebook
+- VS Code
