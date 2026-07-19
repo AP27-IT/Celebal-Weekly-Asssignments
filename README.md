@@ -81,10 +81,32 @@ LangGraph, AutoGen, Tool Use & Function Calling, Agent Evaluation.
 ## 🛠️ Tech Stack
 
 **Languages & Core Libraries:** Python, NumPy, Pandas, Matplotlib, Seaborn
+
 **Machine Learning:** Scikit-learn, XGBoost, LightGBM
+
 **Deep Learning:** TensorFlow / PyTorch
+
 **NLP & GenAI:** LangChain, LangGraph, Transformers, Prompt Engineering, RAG
+
 **Tools:** Jupyter Notebook, Google Colab, Git & GitHub
 
 ---
+
+## 🎯 Key Learnings
+
+- Built a strong foundation in **Python, linear algebra, and statistics** for data science.
+- Designed and evaluated **end-to-end ML pipelines**, from data cleaning to model deployment.
+- Implemented **classification, ensemble, and clustering** techniques for real-world business problems.
+- Developed **deep learning models** (CNNs) for image classification tasks.
+- Explored **sequence models and transformers**, understanding the backbone of modern LLMs.
+- Built **generative models** (Autoencoders, GANs) and explored **RAG-based GenAI applications**.
+- Designed and evaluated **agentic AI pipelines** using LangGraph and AutoGen.
+
+---
+
+## 🤝 Connect With Me
+
+Feel free to explore the notebooks in this repository for detailed implementations of each week's assignment.
+
+⭐ If you found this useful, consider starring the repository!
 
