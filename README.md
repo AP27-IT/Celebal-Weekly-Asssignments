@@ -106,6 +106,8 @@ LangGraph, AutoGen, Tool Use & Function Calling, Agent Evaluation.
 
 ## 🤝 Connect With Me
 
+- 🔗 LinkedIn: [Arpit Podia](https://www.linkedin.com/in/arpit-podia-855580306/)
+
 Feel free to explore the notebooks in this repository for detailed implementations of each week's assignment.
 
 ⭐ If you found this useful, consider starring the repository!
