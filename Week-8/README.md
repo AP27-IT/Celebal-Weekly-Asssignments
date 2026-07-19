@@ -25,3 +25,9 @@ A simple AI agent that understands a user query, routes it to the right tool, an
 - Includes basic error handling (empty queries, invalid math, etc.)
 - Logs each step (info/warning/error) using Python's `logging` module
 - Calculator input is sanitized to only allow safe math characters
+
+
+If GitHub preview fails, open the notebook in:
+- Google Colab (https://colab.research.google.com/drive/1mesid2fTrdNKfWME6h7dVhh4JqH0vKwl?usp=sharing)
+- Jupyter Notebook
+- VS Code
